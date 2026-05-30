@@ -1,0 +1,10 @@
+import DashboardLayoutShell from "@/components/dashboard/DashboardLayoutShell";
+
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <DashboardLayoutShell basePath="/dashboard-rh" allowedRoles={["RH"]}>
+      {children}
+    </DashboardLayoutShell>
+  );
+}
+
